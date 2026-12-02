@@ -31,7 +31,9 @@ void day1(){
                     return a.occurences > b.occurences;
                   });
         auto result = items.at(0).id * items.at(1).id * items.at(2).id;
-        std::cout << "Result: " << result << std::endl;
+        std::cout << "Most common: " << result << ", least common: ";
+        result = (items.end() - 1)->id * (items.end() - 2)->id * (items.end() - 3)->id;
+        std::cout << result << std::endl;
     } catch ( const std::exception& error ) {
         std::cerr << "Error: " << error.what() << '\n';
     }
